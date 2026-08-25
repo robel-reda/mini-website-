@@ -48,14 +48,22 @@ body {
 .logo-area {
     display: flex;
     flex-direction: column;
-    text-align: center;
+    text-align: left;
 }
 
-.logo-icon { font-size: 1.8rem; line-height: 1; margin-bottom: 4px; }
+/* 🎯 NEW LOGO CONTROLS: Ensures your graphic image proportions look perfect */
+.company-logo-img {
+    width: auto;
+    height: 42px;
+    object-fit: contain;
+    margin-bottom: 6px;
+    display: block;
+}
+
 .logo-text { font-weight: bold; text-transform: uppercase; letter-spacing: 2px; font-size: 1.1rem; }
 .logo-sub { font-size: 0.55rem; color: #888; letter-spacing: 1px; }
 
-/* 🎯 STYLES LOGO ANCHOR INTERFACES TO STAND STRAIGHT AND SIZE CLEANLY */
+/* Styles Social Anchor Interfaces to Stand Straight and Size Cleanly */
 .social-icons {
     display: flex;
     align-items: center;
