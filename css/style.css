@@ -54,14 +54,14 @@ body {
 /* 🎯 NEW LOGO CONTROLS: Ensures your graphic image proportions look perfect */
 .company-logo-img {
     width: auto;
-    height: 42px;
+    height: 60px;
     object-fit: contain;
     margin-bottom: 6px;
     display: block;
 }
 
 .logo-text { font-weight: bold; text-transform: uppercase; letter-spacing: 2px; font-size: 1.1rem; }
-.logo-sub { font-size: 0.55rem; color: #888; letter-spacing: 1px; }
+.logo-sub { font-size: 0.75rem; color: #888; letter-spacing: 5px; }
 
 /* Styles Social Anchor Interfaces to Stand Straight and Size Cleanly */
 .social-icons {
@@ -177,7 +177,7 @@ img {
 
 .day-range { font-size: 2.2rem; font-weight: bold; line-height: 1; }
 .month-label { font-size: 1.8rem; font-weight: bold; color: var(--color-gold-accent); letter-spacing: 1px; }
-.year-label { font-size: 1.3rem; letter-spacing: 2px; color: #888; }
+.year-label { font-size: 1.9rem; font-weight: bold; color:whitesmoke; }
 
 .editorial-text-card {
     color: var(--color-text-muted);
