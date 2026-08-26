@@ -246,8 +246,14 @@ img {
         text-align: left;
     }
     
-    .footer-link {
-        display: inline;
-        margin-top: 3;
-        margin-left: 4px;
-    }
+.footer-link {
+    display: inline;
+    margin-top: 3px;   /* Added 'px' unit */
+    margin-left: 4px;
+}
+
+.top-logo:hover {      /* Added dot '.' and removed the space */
+    opacity: 1;
+    color: var(--color-gold-accent); /* Glows luxury gold on mouse hover */
+    transform: scale(1.1);
+}
