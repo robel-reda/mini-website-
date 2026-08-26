@@ -54,12 +54,11 @@ body {
 /* 🎯 NEW LOGO CONTROLS: Ensures your graphic image proportions look perfect */
 .company-logo-img {
     width: auto;
-    height: 60px;
+    height: 100px;
     object-fit: contain;
     margin-bottom: 6px;
     display: block;
 }
-
 .logo-text { font-weight: bold; text-transform: uppercase; letter-spacing: 2px; font-size: 1.1rem; }
 .logo-sub { font-size: 0.75rem; color: #888; letter-spacing: 5px; }
 
@@ -252,4 +251,3 @@ img {
         margin-top: 0;
         margin-left: 4px;
     }
-}
