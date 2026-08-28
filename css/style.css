@@ -257,3 +257,20 @@ img {
     color: var(--color-gold-accent); /* Glows luxury gold on mouse hover */
     transform: scale(1.1);
 }
+footer {
+    width: 100%;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #1e1e24;
+    color: white;
+}
+
+footer img {
+    width: 30px;
+    height: 30px;
+    margin-top: 10px;
+}
+
+footer a {
+    display: inline-block;
+}
